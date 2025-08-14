@@ -1,0 +1,10 @@
+Subject: Urgent - Account Locked
+
+Dear User,
+
+We noticed unusual activity in your bank account. Please click here to verify your account and update your information immediately.
+
+Failure to do so may result in account suspension.
+
+Best regards,
+Security Team
